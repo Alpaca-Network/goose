@@ -273,4 +273,19 @@ export const PROVIDER_REGISTRY: ProviderRegistry[] = [
       ],
     },
   },
+  {
+    name: 'GatewayZ',
+    details: {
+      id: 'gatewayz',
+      name: 'GatewayZ',
+      description:
+        'Universal AI gateway providing access to 10,000+ models including GPT-4, Claude, Gemini, and more through a single API',
+      parameters: [
+        {
+          name: 'GATEWAYZ_API_KEY',
+          is_secret: true,
+        },
+      ],
+    },
+  },
 ];
